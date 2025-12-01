@@ -1,0 +1,885 @@
+/* Import Barlow font with a wide range of weights */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Apply Barlow to all elements */
+body, button, input, select, textarea {
+    font-family: 'Barlow', sans-serif !important;
+}
+
+/* Base font settings */
+body {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #1C1E2A;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Navigation */
+.navbar,
+.navbar-brand,
+.nav-link,
+.dropdown-menu {
+    font-family: 'Barlow', sans-serif !important;
+}
+
+/* Buttons */
+.btn {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Forms */
+.form-control,
+.form-select,
+.input-group-text {
+    font-family: 'Barlow', sans-serif;
+}
+
+/* Investor section specific */
+.investor-heading {
+    font-family: 'Barlow', sans-serif !important;
+    font-weight: 800;
+    font-size: 68px;
+}
+
+.investor-subheading {
+    font-family: 'Barlow', sans-serif !important;
+    font-weight: 500;
+}
+
+.investor-pill-item {
+    font-family: 'Barlow', sans-serif !important;
+    font-weight: 500;
+}
+
+/* Ensure all text elements use Barlow */
+p, a, span, div, li, td, th, label, small, strong, em {
+    font-family: 'Barlow', sans-serif !important;
+}
+
+/* Override any Bootstrap defaults */
+:root {
+    --bs-font-sans-serif: 'Barlow', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+}
+
+/* For any elements that might be using system fonts */
+* {
+    font-family: 'Barlow', sans-serif !important;
+}
+
+/* Fix for form elements in WebKit browsers */
+input,
+button,
+select,
+textarea {
+    font-family: inherit;
+}
+
+/* Ensure icons remain visible */
+i, .fa, .fas, .far, .fab {
+    font-family: 'Font Awesome 6 Free' !important;
+}
+
+/* Line Icons */
+[class^="lni-"], [class*=" lni-"] {
+    font-family: 'LineIcons' !important;
+    font-style: normal;
+}
+ 
+ .hero-video-section {
+  position: relative;
+  min-height: 90vh;
+  height: 90vh;
+  color: #fff;
+  overflow: hidden;
+ }
+
+ .hero-video-section video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+ }
+
+ .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2;
+ }
+
+ .hero-content {
+  position: relative;
+  z-index: 3;
+ }
+
+ .intro-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+ }
+
+ .intro-overlay.intro-start {
+  opacity: 1;
+  visibility: visible;
+  animation: intro-overlay-fade-in 0.7s forwards;
+ }
+
+ .intro-overlay.intro-hide {
+  animation: intro-overlay-fade 0.7s forwards;
+ }
+
+ .intro-image {
+  max-width: 80%;
+  height: auto;
+ }
+
+ .intro-image-left {
+  filter: blur(12px);
+  opacity: 0;
+  animation: intro-left-blur 3.5s forwards;
+ }
+
+ .intro-image-right {
+ opacity: 0;
+ animation: intro-right-fade 3.5s forwards;
+ animation-delay: 0.5s;
+}
+
+img.intro-image.intro-image-right {
+    position: relative;
+    display: block;
+}
+
+@media (max-width: 767.98px) {
+ /* Mobile header & hero adjustments to match mobile design */
+ .header-bar {
+  position: relative;
+  background: #1f73d1;
+ }
+
+ .navbar.header-bar .container {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+ }
+
+ .header-logo {
+  height: 40px;
+  margin-left: 4px;
+ }
+
+ .navbar.header-bar .d-flex.align-items-center.gap-3.ms-auto {
+  gap: 1.5rem;
+ }
+
+ /* Hide dropdown menu on mobile header */
+ .header-bar .dropdown {
+  display: none;
+ }
+
+ /* Show only user icon (no button background or text) */
+ .header-bar .btn-signin {
+  background: transparent;
+  border: none;
+  padding: 0;
+  min-height: auto;
+ }
+
+ .header-bar .btn-signin span {
+  display: none;
+ }
+
+ .header-bar .btn-signin i {
+  font-size: 1.4rem;
+ }
+
+ /* Theme toggle icon sizing on mobile */
+ .header-theme-btn {
+  background-color: transparent;
+  min-height: 32px;
+  min-width: 32px;
+ }
+
+ .hero-video-section {
+  min-height: 100vh;
+  height: 100vh;
+  font-size: 90%;
+ }
+
+ .hero-video-section video {
+  object-position: center top;
+ }
+
+ .intro-overlay .intro-overlay-inner {
+  padding-top: 4.5rem;
+ }
+ 
+ /* Investor First section */
+ .investor-heading {
+  font-size: 2.8rem !important; /* Reduced from larger size */
+  line-height: 1.1;
+ }
+ 
+ .investor-subheading {
+  font-size: 1.4rem !important; /* Reduced from 1.7rem */
+  margin-bottom: 1.5rem !important;
+ }
+ 
+ .investor-pill-item {
+  font-size: 0.95rem !important; /* Slightly smaller pill text */
+  padding: 0.5rem 1rem !important;
+ }
+ 
+ /* Approvals section */
+ .approvals-heading {
+  font-size: 2.5rem !important; /* Reduced from larger size */
+  line-height: 1.1;
+ }
+ 
+ .approvals-small-text {
+  font-size: 1.2rem !important; /* Reduced from 1.6rem */
+  margin-bottom: 0.5rem !important;
+ }
+ 
+ .approvals-point-item {
+  font-size: 16px !important; /* Reduced from 18px */
+  padding: 0.5rem 1.25rem !important;
+  line-height: 1.4;
+ }
+ 
+ .approvals-point-item i {
+  font-size: 22px !important; /* Slightly smaller icon */
+ }
+
+ /* Image sizing */
+ .intro-image {
+  max-width: 55%;
+  width: 55%;
+  margin: 0 auto;
+ }
+
+ .intro-image-left-wrapper,
+ .intro-image-right-wrapper {
+  display: flex;
+  align-items: flex-end;
+ }
+
+ .intro-image-left-wrapper {
+  justify-content: flex-start;
+ }
+
+ /* .intro-image-left {
+  margin-top: 80px;
+ }
+  .intro-image-right {
+  margin-top: -60px;
+ } */
+
+ .intro-image-right-wrapper {
+  justify-content: flex-end;
+ }
+}
+
+@media (min-width: 768px) {
+ .intro-image-right {
+  margin-top: 20px;
+ }
+}
+
+ @keyframes intro-left-blur {
+  0% {
+   opacity: 0;
+   filter: blur(16px);
+  }
+  40% {
+   opacity: 1;
+   filter: blur(6px);
+  }
+  100% {
+   opacity: 1;
+   filter: blur(0);
+  }
+ }
+
+ @keyframes intro-right-fade {
+  0% {
+   opacity: 0;
+  }
+  40% {
+   opacity: 0.6;
+  }
+  100% {
+   opacity: 1;
+  }
+ }
+
+ @keyframes intro-overlay-fade-in {
+  0% {
+   opacity: 0;
+  }
+  100% {
+   opacity: 1;
+  }
+ }
+
+ @keyframes intro-overlay-fade {
+  0% {
+   opacity: 1;
+  }
+  100% {
+   opacity: 0;
+   visibility: hidden;
+  }
+ }
+
+ /* Investor First overlay styles */
+ .intro-overlay-investor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ }
+
+ .investor-intro {
+  max-width: 900px;
+ }
+
+ .investor-heading {
+  font-size: clamp(3.6rem, 5.5vw, 4.8rem);
+  font-size: 82px;
+  font-weight: 500;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+ }
+
+ .investor-highlight {
+  font-weight: 700;
+ }
+
+ .investor-subheading {
+  font-size: 1.7rem;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+ }
+
+ .investor-sub-highlight {
+  color: #ffc933;
+  font-weight: 600;
+ }
+
+ .investor-pill {
+  background-color: rgba(11, 41, 80, 0.9);
+  border-radius: 50px;
+  padding: 1.1rem 2.4rem;
+ }
+
+ .investor-pill-item {
+  color: #ffffff;
+  white-space: nowrap;
+  font-size: 1.05rem;
+ }
+
+ .investor-pill-item i {
+ color: #ffffff;
+}
+
+/* Pop animation for Investor heading and pills (reuse approvals-pop) */
+.investor-heading-pop {
+ animation: approvals-pop 0.7s ease-out forwards;
+}
+
+.investor-pill-pop {
+ animation: approvals-pop 0.6s ease-out forwards;
+}
+
+ /* Third overlay: All Approvals within 45 Working Days */
+ .intro-overlay-approvals {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ }
+
+ .approvals-intro {
+  max-width: 900px;
+ }
+
+ .approvals-small-text {
+ font-size: 1.6rem;
+ font-weight: 500;
+ letter-spacing: 0.05em;
+ text-transform: uppercase;
+ color: #ffffff;
+ margin-bottom: 0.75rem;
+ text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+ .approvals-heading {
+ font-size: clamp(3.1rem, 5.5vw, 4.3rem);
+ font-weight: 700;
+ color: #ffffff;
+ text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+ .approvals-number {
+ color: #ffc933;
+ font-weight: 800;
+ margin-right: 0.3em;
+}
+
+ .approvals-heading-pop {
+ animation: approvals-pop 0.7s ease-out forwards;
+}
+
+.approvals-pill-pop {
+ animation: approvals-pop 0.6s ease-out forwards;
+}
+
+.approvals-small-pop {
+ animation: approvals-pop 0.6s ease-out forwards;
+}
+
+@keyframes approvals-pop {
+ 0% {
+  transform: translateY(20px) scale(0.9);
+  opacity: 0;
+ }
+ 60% {
+  transform: translateY(0) scale(1.08);
+  opacity: 1;
+ }
+ 100% {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+ }
+}
+
+ .approvals-days {
+  color: #ffffff;
+  font-weight: 600;
+ }
+
+ .approvals-points {
+ padding-top: 0.75rem;
+ display: flex;
+ flex-direction: column;
+ gap: 0.6rem;
+}
+
+.approvals-point-item {
+ color: #ffffff;
+ font-size: 18px;
+ line-height: 26px;
+ background-color: rgba(2, 21, 73, 0.767);
+ border-radius: 999px;
+ padding: 0.7rem 1.9rem;
+ width: 100%;
+ justify-content: center;
+ text-align: left;
+ }
+
+.approvals-point-item i {
+ color: #ffffff;
+ font-size: 26px;
+ margin-right: 10px;
+}
+
+.approvals-point-item span {
+ text-transform: capitalize;
+}
+
+/* Desktop: three pills in one row, equal flexible width */
+@media (min-width: 768px) {
+ .approvals-points {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 1rem;
+ }
+
+ .approvals-point-item {
+  width: auto;
+  min-width: 260px;
+ }
+}
+
+ /* Fourth overlay: Punjab Right to Business Act */
+.intro-overlay-fourth {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.fourth-intro {
+ max-width: 900px;
+}
+
+.fourth-small-text {
+ font-size: 1.1rem;
+ font-weight: 500;
+ letter-spacing: 0.08em;
+ text-transform: uppercase;
+ color: #ffffff;
+ margin-bottom: 0.75rem;
+ text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.fourth-heading {
+ font-size: clamp(2.4rem, 4.3vw, 3.4rem);
+ font-weight: 700;
+ color: #ffffff;
+ line-height: 1.15;
+ text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.fourth-highlight-main {
+ color: #ffc933;
+ font-weight: 800;
+ display: block;
+}
+
+.fourth-highlight-sub {
+ color: #ffffff;
+ font-weight: 700;
+ display: block;
+}
+
+.fourth-points {
+ padding-top: 0.75rem;
+ display: flex;
+ flex-direction: column;
+ gap: 0.6rem;
+}
+
+.fourth-point-item {
+ color: #ffffff;
+ font-size: 16px;
+ line-height: 24px;
+ background-color: rgba(2, 21, 73, 0.82);
+ border-radius: 999px;
+ padding: 0.65rem 1.7rem;
+ width: 100%;
+ justify-content: center;
+ text-align: left;
+}
+
+.fourth-point-item i {
+ color: #ffffff;
+ font-size: 22px;
+ margin-right: 8px;
+}
+
+.fourth-point-item span {
+ text-transform: capitalize;
+}
+
+@media (min-width: 768px) {
+ .fourth-points {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+ }
+
+ .fourth-point-item {
+  width: auto;
+  padding-left: 2.4rem;
+  padding-right: 2.4rem;
+ }
+
+ .fourth-point-item:first-child {
+  min-width: 520px;  /* longer pill on top */
+ }
+
+ .fourth-point-item:last-child {
+  min-width: 260px;  /* shorter pill below */
+  align-self: center;
+ }
+}
+
+ .header-logo {
+  height: 55px;
+  width: auto;
+  margin-left: 10px;
+ }
+
+ .header-theme-btn {
+  min-height: 38px;
+  min-width: 38px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #ffffff;
+ }
+
+ .header-theme-btn .theme-icon {
+  font-size: 1.2rem;
+ }
+
+ .header-bar {
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3;
+ }
+
+ .btn {
+  min-height: 38px;
+ }
+
+ .btn-signin {
+  background-color: #db4d00;
+  border-color: #db4d00;
+  color: #ffffff;
+ }
+
+ .btn-signin i {
+  font-size: 1.1rem;
+ }
+
+ .btn-signin:hover,
+ .btn-signin:focus {
+  background-color: #c34500;
+  border-color: #c34500;
+  color: #ffffff;
+ }
+
+ body.dark-theme {
+  background-color: #121212;
+  color: #f8f9fa;
+ }
+ i.fa-solid.fa-user {
+    font-size: 13px;
+}
+
+ /* Navbar stays transparent even in dark theme */
+
+.hero-action-strip {
+ position: relative;
+ margin-top: -30px;
+ z-index: 4;
+}
+
+@media (min-width: 992px) {
+ .hero-action-strip {
+  margin-top: -50px;
+ }
+}
+
+.hero-action-strip-wrapper {
+ background-color: #020617;
+ border-radius: 20px;
+ padding: 1.0rem;
+ box-shadow: 0 18px 35px rgba(15, 23, 42, 0.7);
+ max-width: 960px;
+ margin: 0 auto;
+ display: flex;
+ gap: 0.75rem;
+ align-items: stretch;
+}
+
+.hero-action-card {
+ flex: 1;
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ border-radius: 0.9rem;
+ padding: 0.7rem 1.2rem;
+ font-size: 1rem;
+ font-weight: 600;
+ color: #1C1E2A;
+ text-decoration: none;
+ cursor: pointer;
+ transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.hero-action-card i {
+ font-size: 1.4rem;
+}
+
+.hero-action-card:hover {
+ transform: translateY(-3px) scale(1.01);
+ box-shadow: 0 10px 20px rgba(15, 23, 42, 0.3);
+ filter: brightness(1.02);
+}
+
+.hero-action-card.signup {
+ background-color: #C4EE61;
+}
+
+.hero-action-card.login {
+ background-color: #7ec7ff;
+}
+
+.hero-action-card.verify {
+ background-color: #FFB388;
+}
+
+.hero-action-card.approvals {
+ background-color: #FF9741;
+}
+
+@media (max-width: 767.98px) {
+ .hero-action-strip-wrapper {
+  border-radius: 1.25rem;
+  flex-direction: column;
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
+ }
+
+ .hero-action-card {
+  justify-content: center;
+ }
+}
+
+.invest-punjab-section {
+ padding: 4.5rem 0 4.75rem;
+ background-color: #f1f5f9;
+}
+
+
+
+.invest-eyebrow {
+ font-size: 45px;
+ font-weight: 400;
+ color: #1C1E2A;
+ margin-bottom: 50px;
+}
+
+.invest-eyebrow span {
+ font-weight: 700;
+}
+
+.invest-heading {
+ font-size: 2.4rem;
+ line-height: 1.25;
+ color: #1C1E2A;
+ font-weight: 300;
+ margin-bottom: 1.75rem;
+}
+
+.invest-heading .highlight-number {
+ color: #f97316;
+ font-weight: 700;
+}
+
+.invest-heading .highlight-deemed {
+ color: #1B65B9;
+ font-weight: 700;
+ display: block;
+}
+
+.invest-list {
+ padding-left: 1.25rem;
+ margin-bottom: 2rem;
+ color: #1C1E2A;
+ font-size: 0.98rem;
+ line-height: 1.7;
+}
+
+.invest-list li + li {
+ margin-top: 0.35rem;
+}
+
+.invest-list li span {
+ font-weight: 600;
+}
+
+.invest-actions {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.9rem;
+}
+
+.btn-invest-primary,
+.btn-invest-ghost {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.45rem;
+ padding: 0.8rem 1.7rem;
+ border-radius: 10px;
+ font-size: 0.95rem;
+ font-weight: 600;
+ text-decoration: none;
+ transition: all 0.2s ease;
+ border: 1px solid transparent;
+}
+
+.btn-invest-primary {
+ background-color: #DB4D00;
+ color: #fff;
+ box-shadow: 0 10px 20px rgba(248, 113, 22, 0.35);
+}
+
+.btn-invest-primary i {
+ font-size: 1rem;
+}
+
+.btn-invest-primary:hover {
+ background-color: #ea580c;
+ color: #fff;
+ transform: translateY(-1px);
+ box-shadow: 0 14px 28px rgba(248, 113, 22, 0.45);
+}
+
+.btn-invest-ghost {
+ background-color: #ffffff;
+    color: #DB4D00;
+    border-color: #DB4D00;
+     box-shadow: 0 10px 20px rgba(248, 113, 22, 0.35);
+}
+
+.btn-invest-ghost i {
+ font-size: 0.95rem;
+}
+
+.btn-invest-ghost:hover {
+ background-color: #DB4D00;
+ color: #ffffff;
+}
+
+.invest-image-box {
+ /* background-color: #0f172a; */
+ border-radius: 1.5rem;
+ padding: 0.55rem;
+ max-width: 420px;
+ margin-left: auto;
+}
+
+.invest-image-box img {
+ display: block;
+ width: 100%;
+ height: auto;
+ border-radius: 1.25rem;
+ object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+ .invest-punjab-section {
+  padding-top: 3.25rem;
+ }
+
+ .invest-image-box {
+  margin: 2.25rem auto 0;
+ }
+}
